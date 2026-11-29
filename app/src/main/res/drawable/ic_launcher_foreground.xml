@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple original "A" glyph inside the 72dp adaptive safe zone. -->
+    <path
+        android:pathData="M54,34 L72,78 L64,78 L54,54 L44,78 L36,78 Z"
+        android:fillColor="#4C8DFF" />
+    <path
+        android:pathData="M48,68 L60,68 L60,72 L48,72 Z"
+        android:fillColor="#9CC0FF" />
+</vector>
