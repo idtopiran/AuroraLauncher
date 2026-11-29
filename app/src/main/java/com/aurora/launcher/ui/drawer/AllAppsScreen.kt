@@ -65,7 +65,7 @@ fun AllAppsScreen(
                 .padding(horizontal = 20.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            SearchField(value = query, onValueChange = { query = it })
+            SearchField(value = query, onValueChange = { query = it }, modifier = Modifier.weight(1f))
             Spacer(modifier = Modifier.width(12.dp))
             CloseButton(onClose = onClose)
         }
@@ -87,10 +87,13 @@ fun AllAppsScreen(
 }
 
 @Composable
-private fun SearchField(value: String, onValueChange: (String) -> Unit) {
+private fun SearchField(
+    value: String,
+    onValueChange: (String) -> Unit,
+    modifier: Modifier = Modifier
+) {
     Box(
-        modifier = Modifier
-            .weight(1f)
+        modifier = modifier
             .height(46.dp)
             .clip(RoundedCornerShape(23.dp))
             .background(Color.White.copy(alpha = 0.12f))
